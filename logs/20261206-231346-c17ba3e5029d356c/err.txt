@@ -1,0 +1,81 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qyzgo5m_\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qyzgo5m_\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-95sl9dx4\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-95sl9dx4\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3pbq931v\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3pbq931v\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e5ltm87p\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e5ltm87p\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0u8bqbw8\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0u8bqbw8\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qwbufz95\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qwbufz95\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z3b1fx78\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z3b1fx78\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7aii5qoq\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7aii5qoq\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b8wr28fa\main.py", line 26, in <module>
+    print(uses_all(word, letters))
+          ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b8wr28fa\main.py", line 16, in uses_all
+    a=list(lower(word))
+           ^^^^^
+NameError: name 'lower' is not defined

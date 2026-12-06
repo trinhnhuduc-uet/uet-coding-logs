@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dtr4m07o\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mddv30kl\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-67qrwfs0\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gvtnllqw\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0_cncmph\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_8prfyh6\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y385r354\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k8n5y7ny\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-188kf_gx\main.py", line 16
+    while 
+          ^
+SyntaxError: invalid syntax

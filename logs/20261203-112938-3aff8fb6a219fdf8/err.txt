@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mnrs68j4\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mnrs68j4\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-romhti6b\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-romhti6b\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y9cwrpei\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y9cwrpei\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ovi8nwz9\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ovi8nwz9\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-du2m8t0t\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-du2m8t0t\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uannz02d\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uannz02d\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-on2287py\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-on2287py\main.py", line 3, in fib
+    fib[0]=0
+    ~~~^^^
+IndexError: list assignment index out of range

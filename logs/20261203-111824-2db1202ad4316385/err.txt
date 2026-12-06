@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vo6_gr9h\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vo6_gr9h\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fv5r7qlr\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fv5r7qlr\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r9_rke14\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r9_rke14\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ukpgug8m\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ukpgug8m\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wapvvxq0\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wapvvxq0\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u3jd0tin\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u3jd0tin\main.py", line 3, in index_of_k
+    while arr(i) !=k:
+          ~~~^^^
+TypeError: 'list' object is not callable

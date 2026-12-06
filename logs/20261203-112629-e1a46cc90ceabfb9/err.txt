@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-smuwxzdi\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xiv4o0pl\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sjsscczl\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tparfjbb\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-52z_6ygp\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zc57wqkq\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-no652fq2\main.py", line 2
+    fib(0)=0
+    ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
