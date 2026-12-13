@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-klblwlxs\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-degra5j3\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cjgsogct\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-higdhzd3\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w40s8y3_\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8dp6vtz3\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hwp3reve\main.py", line 3, in <module>
+    for i in range(0,len(a)):
+                     ~~~^^^
+TypeError: object of type 'map' has no len()

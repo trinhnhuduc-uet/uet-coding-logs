@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6_wo8bzb\main.py", line 14, in <module>
+    print(sum_score_by_course(records))
+          ^^^^^^^^^^^^^^^^^^^
+NameError: name 'sum_score_by_course' is not defined. Did you mean: 'sum_scores_by_course'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8jqa4lua\main.py", line 14, in <module>
+    print(sum_score_by_course(records))
+          ^^^^^^^^^^^^^^^^^^^
+NameError: name 'sum_score_by_course' is not defined. Did you mean: 'sum_scores_by_course'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8o3zcz5i\main.py", line 14, in <module>
+    print(sum_score_by_course(records))
+          ^^^^^^^^^^^^^^^^^^^
+NameError: name 'sum_score_by_course' is not defined. Did you mean: 'sum_scores_by_course'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7vt5e4s3\main.py", line 14, in <module>
+    print(sum_score_by_course(records))
+          ^^^^^^^^^^^^^^^^^^^
+NameError: name 'sum_score_by_course' is not defined. Did you mean: 'sum_scores_by_course'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3tgby8dc\main.py", line 14, in <module>
+    print(sum_score_by_course(records))
+          ^^^^^^^^^^^^^^^^^^^
+NameError: name 'sum_score_by_course' is not defined. Did you mean: 'sum_scores_by_course'?

@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_vrnhepg\main.py", line 2, in <module>
+    b=map(int())
+TypeError: map() must have at least two arguments.
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y74fgim8\main.py", line 2, in <module>
+    b=map(int())
+TypeError: map() must have at least two arguments.
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2dg11zq6\main.py", line 2, in <module>
+    b=map(int())
+TypeError: map() must have at least two arguments.
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vk0zv2ap\main.py", line 2, in <module>
+    b=map(int())
+TypeError: map() must have at least two arguments.

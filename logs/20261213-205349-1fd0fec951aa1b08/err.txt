@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bkziety9\main.py", line 1, in <module>
+    a=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xf_xi6q3\main.py", line 1, in <module>
+    a=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tgq7b3xp\main.py", line 1, in <module>
+    a=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jbfea4r7\main.py", line 1, in <module>
+    a=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9atf6x38\main.py", line 1, in <module>
+    a=int(input().split())
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'list'

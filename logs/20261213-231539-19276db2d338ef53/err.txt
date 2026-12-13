@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0cx5z6a3\main.py", line 2
+    b=input().split(-).strip()
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fsbj_sh9\main.py", line 2
+    b=input().split(-).strip()
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_adr7s9t\main.py", line 2
+    b=input().split(-).strip()
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ii6d14z0\main.py", line 2
+    b=input().split(-).strip()
+                     ^
+SyntaxError: invalid syntax

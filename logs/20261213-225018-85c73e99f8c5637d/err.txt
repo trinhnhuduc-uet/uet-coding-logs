@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wfgx587x\main.py", line 13, in <module>
+    score=a[i+1]
+          ~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-22q_82r9\main.py", line 13, in <module>
+    score=a[i+1]
+          ~^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o7hs2q4k\main.py", line 13, in <module>
+    score=a[i+1]
+          ~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e9f3ox03\main.py", line 13, in <module>
+    score=a[i+1]
+          ~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zlp6rumh\main.py", line 13, in <module>
+    score=a[i+1]
+          ~^^^^^
+IndexError: list index out of range

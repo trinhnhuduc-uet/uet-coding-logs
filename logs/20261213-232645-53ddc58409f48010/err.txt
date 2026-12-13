@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y9w_ij5b\main.py", line 13, in <module>
+    for key in a.key():
+               ^^^^^
+AttributeError: 'dict' object has no attribute 'key'. Did you mean: 'keys'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qx8ftjpv\main.py", line 10, in <module>
+    if not a:
+           ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7_cu_3i5\main.py", line 13, in <module>
+    for key in a.key():
+               ^^^^^
+AttributeError: 'dict' object has no attribute 'key'. Did you mean: 'keys'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5nhacs6a\main.py", line 10, in <module>
+    if not a:
+           ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9vwdvehr\main.py", line 13, in <module>
+    for key in a.key():
+               ^^^^^
+AttributeError: 'dict' object has no attribute 'key'. Did you mean: 'keys'?

@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7qrqgodi\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7qrqgodi\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7djfuuwd\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7djfuuwd\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3r0vvr48\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3r0vvr48\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0yu5srm1\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0yu5srm1\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sqd6dheb\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sqd6dheb\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-reakonj3\main.py", line 15, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-reakonj3\main.py", line 3, in index_of_k
+    if  arr(i)==k:
+        ~~~^^^
+TypeError: 'list' object is not callable

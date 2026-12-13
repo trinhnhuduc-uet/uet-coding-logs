@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uwuflsid\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7vwj43kr\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uzpm76fz\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-enjbttwg\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l6xc21fv\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xz1j95lx\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-11jd1498\main.py", line 12
+    elif len(a)=tang+1:
+         ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

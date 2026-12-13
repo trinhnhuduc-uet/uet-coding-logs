@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eedjkqgl\main.py", line 2
+    b=map(int,input().split(-))
+                             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h0rhw9fm\main.py", line 2
+    b=map(int,input().split(-))
+                             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8mhvz_m4\main.py", line 2
+    b=map(int,input().split(-))
+                             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-exuzi5g9\main.py", line 2
+    b=map(int,input().split(-))
+                             ^
+SyntaxError: invalid syntax
