@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eu5wx37l\main.py", line 1, in <module>
+    n=list(input().split(":"," "))
+           ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n4gvc_p1\main.py", line 1, in <module>
+    n=list(input().split(":"," "))
+           ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8cf63hbv\main.py", line 1, in <module>
+    n=list(input().split(":"," "))
+           ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ulwxay97\main.py", line 1, in <module>
+    n=list(input().split(":"," "))
+           ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-19wju9u6\main.py", line 1, in <module>
+    n=list(input().split(":"," "))
+           ~~~~~~~~~~~~~^^^^^^^^^
+TypeError: 'str' object cannot be interpreted as an integer

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4hg_ojkh\main.py", line 5, in <module>
+    for y in range (y,len(n)):
+                    ^
+NameError: name 'y' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m323_4ml\main.py", line 5, in <module>
+    for y in range (y,len(n)):
+                    ^
+NameError: name 'y' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s2r6x_zn\main.py", line 5, in <module>
+    for y in range (y,len(n)):
+                    ^
+NameError: name 'y' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-izu9ubzq\main.py", line 5, in <module>
+    for y in range (y,len(n)):
+                    ^
+NameError: name 'y' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nyi0a41y\main.py", line 5, in <module>
+    for y in range (y,len(n)):
+                    ^
+NameError: name 'y' is not defined

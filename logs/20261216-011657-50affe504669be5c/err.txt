@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_g449fbl\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_g449fbl\main.py", line 6, in process_scores
+    for x,z in data.items():
+               ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_kq58wj3\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_kq58wj3\main.py", line 6, in process_scores
+    for x,z in data.items():
+               ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1vr2cypn\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1vr2cypn\main.py", line 6, in process_scores
+    for x,z in data.items():
+               ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-trxjef46\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-trxjef46\main.py", line 6, in process_scores
+    for x,z in data.items():
+               ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zsscb9_5\main.py", line 15, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zsscb9_5\main.py", line 6, in process_scores
+    for x,z in data.items():
+               ^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

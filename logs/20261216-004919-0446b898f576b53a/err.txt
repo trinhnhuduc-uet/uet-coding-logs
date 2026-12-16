@@ -1,0 +1,48 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mpn_75f7\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-te8gx5d6\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-enbz7qx7\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j23of_8j\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fbje5d7d\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d1w9he7h\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2y71vmxu\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                          ~^^^^^
+IndexError: list index out of range
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-67i1oc11\main.py", line 5, in <module>
+    a.append((k[1],k[i+1],k[i+2]))
+                   ~^^^^^
+IndexError: list index out of range

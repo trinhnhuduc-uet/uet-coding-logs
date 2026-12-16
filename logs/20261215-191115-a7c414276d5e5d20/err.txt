@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d7fw1h6a\main.py", line 12, in <module>
+    for a,b in b.items():
+               ^^^^^^^
+AttributeError: 'int' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-61n2thyr\main.py", line 12, in <module>
+    for a,b in b.items():
+               ^^^^^^^
+AttributeError: 'int' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q9fxs4z1\main.py", line 12, in <module>
+    for a,b in b.items():
+               ^^^^^^^
+AttributeError: 'int' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nx7yy1wu\main.py", line 12, in <module>
+    for a,b in b.items():
+               ^^^^^^^
+AttributeError: 'int' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7xzw9jnk\main.py", line 12, in <module>
+    for a,b in b.items():
+               ^^^^^^^
+AttributeError: 'int' object has no attribute 'items'

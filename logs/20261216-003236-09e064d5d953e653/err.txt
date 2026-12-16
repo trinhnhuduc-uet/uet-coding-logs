@@ -1,0 +1,9 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oc9r_kvc\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oc9r_kvc\main.py", line 4, in fib
+    f[1]= 1
+    ~^^^
+IndexError: list assignment index out of range

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jbtvmswg\main.py", line 1
+    n=list(map(int,input().split())
+          ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y672jatg\main.py", line 1
+    n=list(map(int,input().split())
+          ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-joa2_2p5\main.py", line 1
+    n=list(map(int,input().split())
+          ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pvm0vykb\main.py", line 1
+    n=list(map(int,input().split())
+          ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z16ha7zx\main.py", line 1
+    n=list(map(int,input().split())
+          ^
+SyntaxError: '(' was never closed

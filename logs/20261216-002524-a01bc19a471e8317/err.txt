@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cdjsoavp\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cdjsoavp\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rauoo1s6\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rauoo1s6\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mhk532xy\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mhk532xy\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hahqxukr\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hahqxukr\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5lcbdc37\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5lcbdc37\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tqmtn2z2\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tqmtn2z2\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i8dqh3ks\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i8dqh3ks\main.py", line 2, in fib
+    f(n)==[]*(n+1)
+    ^
+NameError: name 'f' is not defined

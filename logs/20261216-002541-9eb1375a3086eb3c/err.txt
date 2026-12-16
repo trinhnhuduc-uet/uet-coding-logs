@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ghd0ra02\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ghd0ra02\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ub5uo0ua\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ub5uo0ua\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qg9f040_\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qg9f040_\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zuxaxbla\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zuxaxbla\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bm8d5jj1\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bm8d5jj1\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wv0cn2x3\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wv0cn2x3\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_na_u452\main.py", line 16, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_na_u452\main.py", line 3, in fib
+    f[0]=1
+    ^
+NameError: name 'f' is not defined. Did you mean: 'fn'?

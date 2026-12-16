@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-114rbmul\main.py", line 22, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-114rbmul\main.py", line 16, in process_scores
+    return (float(f'{tb:.1f}'),sort(c))
+                               ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3mp_8gz6\main.py", line 22, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3mp_8gz6\main.py", line 16, in process_scores
+    return (float(f'{tb:.1f}'),sort(c))
+                               ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u5r3ltza\main.py", line 22, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u5r3ltza\main.py", line 16, in process_scores
+    return (float(f'{tb:.1f}'),sort(c))
+                               ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dibcqo78\main.py", line 22, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dibcqo78\main.py", line 16, in process_scores
+    return (float(f'{tb:.1f}'),sort(c))
+                               ^^^^
+NameError: name 'sort' is not defined. Did you mean: 'sorted'?

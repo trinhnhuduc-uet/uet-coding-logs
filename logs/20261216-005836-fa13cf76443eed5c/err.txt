@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8it8jd7u\main.py", line 7, in <module>
+    print(min(y),end=" ")
+          ~~~^^^
+ValueError: min() iterable argument is empty

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4qawxm3b\main.py", line 6
+    if n[i]+n[y]==m and [(n[i],n[y])] not in k
+                                              ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x3miojyw\main.py", line 6
+    if n[i]+n[y]==m and [(n[i],n[y])] not in k
+                                              ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1sywaefa\main.py", line 6
+    if n[i]+n[y]==m and [(n[i],n[y])] not in k
+                                              ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lpqbwg5s\main.py", line 6
+    if n[i]+n[y]==m and [(n[i],n[y])] not in k
+                                              ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jeek90rp\main.py", line 6
+    if n[i]+n[y]==m and [(n[i],n[y])] not in k
+                                              ^
+SyntaxError: expected ':'

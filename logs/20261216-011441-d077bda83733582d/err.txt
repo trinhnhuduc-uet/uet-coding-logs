@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6qyjosc_\main.py", line 2
+    d=list(data
+          ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-of6suofn\main.py", line 2
+    d=list(data
+          ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lb524q1p\main.py", line 2
+    d=list(data
+          ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a2se97nt\main.py", line 2
+    d=list(data
+          ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kworbd39\main.py", line 2
+    d=list(data
+          ^
+SyntaxError: '(' was never closed
