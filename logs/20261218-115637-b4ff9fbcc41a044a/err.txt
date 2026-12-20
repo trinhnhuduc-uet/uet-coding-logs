@@ -1,0 +1,18 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7z2j2h35\main.py", line 9, in <module>
+    while n[x]<n[x+1] and x+1<=len(n)-1:
+               ~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-88f_4oxb\main.py", line 9, in <module>
+    while n[x]<n[x+1] and x+1<=len(n)-1:
+               ~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-toaevy3_\main.py", line 9, in <module>
+    while n[x]<n[x+1] and x+1<=len(n)-1:
+               ~^^^^^
+IndexError: list index out of range

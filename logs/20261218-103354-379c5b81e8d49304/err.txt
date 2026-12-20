@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ascok2lj\main.py", line 9, in <module>
+    print(bubble_sort(n))
+          ~~~~~~~~~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ascok2lj\main.py", line 7, in bubble_sort
+    return (i,end==" ")
+              ^^^
+NameError: name 'end' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9ze0athg\main.py", line 9, in <module>
+    print(bubble_sort(n))
+          ~~~~~~~~~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9ze0athg\main.py", line 7, in bubble_sort
+    return (i,end==" ")
+              ^^^
+NameError: name 'end' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vm8gjjap\main.py", line 9, in <module>
+    print(bubble_sort(n))
+          ~~~~~~~~~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vm8gjjap\main.py", line 7, in bubble_sort
+    return (i,end==" ")
+              ^^^
+NameError: name 'end' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u3lmj7gu\main.py", line 9, in <module>
+    print(bubble_sort(n))
+          ~~~~~~~~~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u3lmj7gu\main.py", line 7, in bubble_sort
+    return (i,end==" ")
+              ^^^
+NameError: name 'end' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-adhrtn2y\main.py", line 9, in <module>
+    print(bubble_sort(n))
+          ~~~~~~~~~~~^^^
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-adhrtn2y\main.py", line 7, in bubble_sort
+    return (i,end==" ")
+              ^^^
+NameError: name 'end' is not defined

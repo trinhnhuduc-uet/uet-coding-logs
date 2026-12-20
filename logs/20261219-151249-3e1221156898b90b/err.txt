@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hfj_zcwq\main.py", line 4
+    k=[1:len(n):len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ikfrgzjr\main.py", line 4
+    k=[1:len(n):len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hz_oiujo\main.py", line 4
+    k=[1:len(n):len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z1apssv9\main.py", line 4
+    k=[1:len(n):len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n29v4vx8\main.py", line 4
+    k=[1:len(n):len(m)]
+        ^
+SyntaxError: invalid syntax

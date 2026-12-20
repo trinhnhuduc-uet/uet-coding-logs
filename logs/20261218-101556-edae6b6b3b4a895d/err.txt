@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9kilfgy4\main.py", line 3
+    while right<=left and mid =(right+left)//2:
+                              ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hmp3uvnf\main.py", line 3
+    while right<=left and mid =(right+left)//2:
+                              ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3ulq341j\main.py", line 3
+    while right<=left and mid =(right+left)//2:
+                              ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-45s672zx\main.py", line 3
+    while right<=left and mid =(right+left)//2:
+                              ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uurj2mzt\main.py", line 3
+    while right<=left and mid =(right+left)//2:
+                              ^
+SyntaxError: invalid syntax

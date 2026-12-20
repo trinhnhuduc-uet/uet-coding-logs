@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-830k_ptd\main.py", line 4, in <module>
+    if int(n[i])<int(n[i+1]):
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '[10'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rvt50pth\main.py", line 4, in <module>
+    if int(n[i])<int(n[i+1]):
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '[0'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-alyt6pq5\main.py", line 4, in <module>
+    if int(n[i])<int(n[i+1]):
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '[7'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ugt27pfy\main.py", line 4, in <module>
+    if int(n[i])<int(n[i+1]):
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '[1'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1qe_hud2\main.py", line 4, in <module>
+    if int(n[i])<int(n[i+1]):
+       ~~~^^^^^^
+ValueError: invalid literal for int() with base 10: '[1'

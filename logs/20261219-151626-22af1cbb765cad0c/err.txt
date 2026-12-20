@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-03j20r7b\main.py", line 4
+    k=n.[0:len(n)-1:len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-btkvnq5p\main.py", line 4
+    k=n.[0:len(n)-1:len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-koqj5wqy\main.py", line 4
+    k=n.[0:len(n)-1:len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_s4cibqa\main.py", line 4
+    k=n.[0:len(n)-1:len(m)]
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jhsyc4h8\main.py", line 4
+    k=n.[0:len(n)-1:len(m)]
+        ^
+SyntaxError: invalid syntax

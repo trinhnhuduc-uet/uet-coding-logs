@@ -1,0 +1,123 @@
+=== #1 ===
+["There's", 'a', 'fire']
+4
+['a', 'fire', 'that']
+4
+['fire', 'that', 'burns']
+4
+['that', 'burns', 'inside.']
+4
+['burns', 'inside.']
+4
+=== #2 ===
+["It's", 'an', 'instinct', 'that', 'never', 'lies.', 'The', "target's", 'tattooed']
+10
+['an', 'instinct', 'that', 'never', 'lies.', 'The', "target's", 'tattooed', 'between']
+10
+['instinct', 'that', 'never', 'lies.', 'The', "target's", 'tattooed', 'between', 'our']
+10
+['that', 'never', 'lies.', 'The', "target's", 'tattooed', 'between', 'our', 'eyes.']
+10
+['never', 'lies.', 'The', "target's", 'tattooed', 'between', 'our', 'eyes.']
+10
+['lies.', 'The', "target's", 'tattooed', 'between', 'our', 'eyes.']
+10
+['The', "target's", 'tattooed', 'between', 'our', 'eyes.']
+10
+["target's", 'tattooed', 'between', 'our', 'eyes.']
+10
+['tattooed', 'between', 'our', 'eyes.']
+10
+['between', 'our', 'eyes.']
+10
+['our', 'eyes.']
+10
+=== #3 ===
+["Everyone's", 'watching']
+3
+['watching', 'through']
+3
+['through', 'your']
+3
+['your', 'eyes.']
+3
+['eyes.', "There's"]
+3
+["There's", 'only']
+3
+['only', 'two']
+3
+['two', 'options.']
+3
+['options.', 'Win']
+3
+['Win', 'or']
+3
+['or', 'die,']
+3
+['die,', 'win']
+3
+['win', 'or']
+3
+['or', 'die.']
+3
+['die.', 'Win']
+3
+['Win', 'or']
+3
+['or', 'die,']
+3
+['die,', 'die,']
+3
+['die,', 'die,']
+3
+['die,', 'die,']
+3
+['die,', 'die.']
+3
+=== #4 ===
+['It', 'went', 'from']
+4
+['went', 'from', 'a']
+4
+['from', 'a', 'spark']
+4
+['a', 'spark', 'to']
+4
+['spark', 'to', 'an']
+4
+['to', 'an', 'open']
+4
+['an', 'open', 'flame.']
+4
+['open', 'flame.', 'Now']
+4
+['flame.', 'Now', "destiny's"]
+4
+['Now', "destiny's", 'calling']
+4
+["destiny's", 'calling', 'out']
+4
+['calling', 'out', 'your']
+4
+['out', 'your', 'name.']
+4
+['your', 'name.', 'So']
+4
+['name.', 'So', 'reply,']
+4
+['So', 'reply,', 'so']
+4
+['reply,', 'so', 'reply.']
+4
+['so', 'reply.']
+4
+=== #5 ===
+['And', 'ignite.', 'Ignite.', 'Ignite.', 'Ignite.']
+6
+['ignite.', 'Ignite.', 'Ignite.', 'Ignite.']
+6
+['Ignite.', 'Ignite.', 'Ignite.']
+6
+['Ignite.', 'Ignite.']
+6

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qoiqe02k\main.py", line 15
+    if k[i:i+len(h)]==h[]:
+                        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-g5jns8hq\main.py", line 15
+    if k[i:i+len(h)]==h[]:
+                        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-esv30tf6\main.py", line 15
+    if k[i:i+len(h)]==h[]:
+                        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xa30j8iv\main.py", line 15
+    if k[i:i+len(h)]==h[]:
+                        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lilx7slm\main.py", line 15
+    if k[i:i+len(h)]==h[]:
+                        ^
+SyntaxError: invalid syntax
