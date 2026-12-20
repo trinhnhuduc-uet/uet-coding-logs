@@ -58,3 +58,33 @@ Traceback (most recent call last):
     b=[[x] for x in a]
                     ^
 NameError: name 'a' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hstet9kc\main.py", line 2, in <module>
+    b=[[x] for x in a]
+                    ^
+NameError: name 'a' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k4g6ksld\main.py", line 2, in <module>
+    b=[[x] for x in a]
+                    ^
+NameError: name 'a' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3t8jiex_\main.py", line 2, in <module>
+    b=[[x] for x in a]
+                    ^
+NameError: name 'a' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a6l11fmd\main.py", line 2, in <module>
+    b=[[x] for x in a]
+                    ^
+NameError: name 'a' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2jovhqlz\main.py", line 2, in <module>
+    b=[[x] for x in a]
+                    ^
+NameError: name 'a' is not defined
