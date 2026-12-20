@@ -1,0 +1,10 @@
+=== #1 ===
+{'May': 1, 'Troi': 2, 'Cua': 3, 'Em': 4}
+=== #2 ===
+{'Hoa hong': 1, 'hoa hue': 2, 'hoa lan': 3, 'hoa huong duong': 4}
+=== #3 ===
+{'Rau den': 1, 'rau day': 2, 'Rau muong': 3, '    ca rot': 4}
+=== #4 ===
+{' Thu  hai': 1, 'Thu ba ': 2, '  Chu   nhat': 3, 'Thu bay': 4}
+=== #5 ===
+{'1': 1, '3': 2, '0': 3, '2': 4}

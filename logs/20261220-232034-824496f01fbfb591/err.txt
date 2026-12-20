@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9mda26mr\main.py", line 4
+    while i=n[i-1] :
+          ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-san5tij0\main.py", line 4
+    while i=n[i-1] :
+          ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d9rc8w3j\main.py", line 4
+    while i=n[i-1] :
+          ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yrdtq4n4\main.py", line 4
+    while i=n[i-1] :
+          ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-av8ho_fy\main.py", line 4
+    while i=n[i-1] :
+          ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
