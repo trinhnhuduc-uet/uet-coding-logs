@@ -1,0 +1,6 @@
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-75sk8y6_\main.py", line 12, in <module>
+    print(f"Nghiem kep x = {((-b+d**(0,5))/(2*a)):.2f}")
+                                 ~^^~~~~~
+TypeError: unsupported operand type(s) for ** or pow(): 'float' and 'tuple'

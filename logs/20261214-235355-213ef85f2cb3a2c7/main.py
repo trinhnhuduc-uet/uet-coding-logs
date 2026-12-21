@@ -1,9 +1,0 @@
-n=eval(input())
-d={}
-for i in range (0,len(n)-1,2):
-  if n[i] not in d:
-    d[n[i]]=n[i+1]
-  else:
-    d[n[i]]+=1
-print(d)
-  

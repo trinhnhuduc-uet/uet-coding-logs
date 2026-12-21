@@ -1,0 +1,48 @@
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3uu8myxj\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m1z8cu55\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-da50ys2o\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4qlo8eqw\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hc1vd420\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-511kqpae\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d88evqmj\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nf4n6p0l\main.py", line 5, in <module>
+    while n<=0 or n in float:
+                  ^^^^^^^^^^
+TypeError: argument of type 'type' is not a container or iterable

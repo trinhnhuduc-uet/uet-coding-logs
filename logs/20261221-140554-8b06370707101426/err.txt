@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vi3mt_x5\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jzxsxwcc\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n0tlzt1o\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hbn7wxxp\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l1940em5\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gnc87eu5\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-imf3umti\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9j_9uvoh\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tudfsb_i\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dvgledvq\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nevxurmx\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m6_oadlw\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #13 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xswa_682\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #14 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qmx8_7vq\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed
+=== #15 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c3gqj0qc\main.py", line 5
+    n=int(input()
+         ^
+SyntaxError: '(' was never closed

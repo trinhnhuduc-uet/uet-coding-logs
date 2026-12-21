@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-se842fw8\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lw1sjv29\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-krtd7sjp\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-whoy2qev\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5p69sfbj\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dgzzh6dz\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ug2gfaui\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-87yawhg1\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h17mnct6\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_moe2dfz\main.py", line 1
+    n=list(map(int,input().split())))
+                                    ^
+SyntaxError: unmatched ')'

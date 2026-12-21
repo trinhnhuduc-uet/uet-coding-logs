@@ -1,0 +1,48 @@
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-up2syicn\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r27ow6bu\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xvqqilhm\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ittff3cc\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_n58yo0t\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xy_3hu68\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pqygphoh\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ltvgdkd7\main.py", line 5, in <module>
+    print(n=int(input()))
+    ~~~~~^^^^^^^^^^^^^^^^
+TypeError: print() got an unexpected keyword argument 'n'

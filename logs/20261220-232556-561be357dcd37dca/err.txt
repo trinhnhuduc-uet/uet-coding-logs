@@ -1,6 +1,0 @@
-=== #1 ===
-Traceback (most recent call last):
-  File "C:\Users\Admin\AppData\Local\Temp\py-run-7z78llu6\main.py", line 5, in <module>
-    while i==n[s+i+1*i]:
-             ~^^^^^^^^^
-IndexError: list index out of range

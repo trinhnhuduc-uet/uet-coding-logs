@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5t6xxp3c\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '2 1'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_oj0eh3v\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '-1 1'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n1m5vpcb\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '0 1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gd477ck_\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '7 3'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1n52yoke\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '0 999999999999999999'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wgam7fuu\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '1000000000000000000 1000000000000000000'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1dtr3_a8\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '1000000000000000001 1000000000000000000'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-aq3e6oqa\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '2000000000000000000 1000000000000000000'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1t5g7xj1\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '-4 3'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jx2b6mln\main.py", line 1, in <module>
+    n=int(input().strip())
+ValueError: invalid literal for int() with base 10: '2112202600000000 15112003'

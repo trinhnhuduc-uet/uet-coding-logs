@@ -1,0 +1,54 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9_01nghy\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-znan3x__\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m_x5_u4v\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7l374qbn\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_qjz5qpj\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c3nck_gq\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-spx_lc3c\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fuwvu8u_\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xv51hm4a\main.py", line 5, in <module>
+    if sum(n[i])>sum(n[y]):
+       ~~~^^^^^^
+TypeError: 'int' object is not iterable

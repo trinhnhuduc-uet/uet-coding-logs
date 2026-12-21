@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1xqsnyap\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-slgjyctn\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-afcfivn_\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-amc9_g57\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yuisg5kw\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9jaw4v25\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nc9og3il\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2t9hu40d\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7i8e1j3i\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2k1nfqsg\main.py", line 2
+    d=(b**2-4a*c)
+            ^
+SyntaxError: invalid decimal literal

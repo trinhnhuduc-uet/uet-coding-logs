@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tw2_lbkn\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xtkkhfdw\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-thv1ttog\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-njw80rx9\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ia2_i1l1\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nou1b19p\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-es3s8840\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j34ibye6\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rb7jee6y\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cdv0mnhp\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nj0w0rnr\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-evzq7i0q\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5ak70278\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a5po87gs\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d6zl6iz3\main.py", line 4, in <module>
+    if n<=0:
+       ^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'

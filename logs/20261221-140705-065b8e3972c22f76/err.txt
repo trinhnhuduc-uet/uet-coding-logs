@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p2phhss0\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d56fnm_s\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-peqixvkn\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m_gbbv_b\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_plqyfnt\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-22rn9l4o\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0l57654l\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1ro2bk5c\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a_uq831x\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0yyf1aqe\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t8ub58tg\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lta6z_xa\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #13 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-122u0vx4\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #14 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cs7436ho\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax
+=== #15 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jil80kkb\main.py", line 6
+    elif n>0:
+    ^^^^
+SyntaxError: invalid syntax

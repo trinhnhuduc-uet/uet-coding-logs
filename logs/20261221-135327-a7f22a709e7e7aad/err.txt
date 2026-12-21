@@ -1,0 +1,27 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-btty9a8q\main.py", line 16, in <module>
+    x1=((-b-d**(0,5))/(2*a))
+            ~^^~~~~~
+TypeError: unsupported operand type(s) for ** or pow(): 'int' and 'tuple'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lxfy9gfi\main.py", line 16, in <module>
+    x1=((-b-d**(0,5))/(2*a))
+            ~^^~~~~~
+TypeError: unsupported operand type(s) for ** or pow(): 'int' and 'tuple'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yi345bpm\main.py", line 1, in <module>
+    a=int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t7bkbxms\main.py", line 1, in <module>
+    a=int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_kbxyxza\main.py", line 1, in <module>
+    a=int(input())
+ValueError: invalid literal for int() with base 10: '0.5'

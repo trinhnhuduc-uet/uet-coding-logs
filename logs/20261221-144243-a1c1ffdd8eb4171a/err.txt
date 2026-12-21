@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dmpbq19j\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-we4tcno6\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tlhk1n3l\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ned83ser\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-itcmi9jb\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ypodup3f\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9sd51scu\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5mbega8l\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1dqsxxxg\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xy5stx5_\main.py", line 6
+    while  0<=y<10**18
+                      ^
+SyntaxError: expected ':'
